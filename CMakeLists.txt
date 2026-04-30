@@ -7,7 +7,6 @@ set(CMAKE_OBJCXX_STANDARD 17)
 
 include_directories(include)
 
-# Grab all .cpp files in src/
 file(GLOB_RECURSE SOURCES "src/*.cpp")
 
 add_executable(GlitchInReality MACOSX_BUNDLE
